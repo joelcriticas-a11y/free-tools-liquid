@@ -1,0 +1,14 @@
+{
+  "sections": {
+    "main": {
+      "type": "faceseek-widget",
+      "settings": {
+        "heading": "Free tools, no sign-up",
+        "widget": "face"
+      }
+    }
+  },
+  "order": [
+    "main"
+  ]
+}
